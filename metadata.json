@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Drive",
+  "description": "A personal file storage app with search, filtering, and preview capabilities.",
+  "requestFramePermissions": []
+}
